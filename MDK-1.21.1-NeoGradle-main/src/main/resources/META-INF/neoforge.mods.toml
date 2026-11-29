@@ -1,0 +1,36 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "${mod_license}"
+issueTrackerURL = "https://github.com/tropfen33/Molten-Vents-Rarity-Tuner/issues"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+authors = "Tropfen_33"
+description = '''Config-driven spawn rarity for every Create: Molten Vents vent, globally or per vent, without editing datapacks.'''
+logoFile = "molten_vents_rarity_tuner_logo.png"
+
+[[mixins]]
+config = "molten_vents_rarity_tuner.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "molten_vents"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
